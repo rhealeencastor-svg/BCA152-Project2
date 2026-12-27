@@ -1,0 +1,15 @@
+.pio/
+.vscode/
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+checkout.local.json
+src/checkout.local.h
+__pycache__/
+.env
+
+.DS_Store
+*.log
+.env.*
+build/
+.venv/
